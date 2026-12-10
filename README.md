@@ -6,7 +6,7 @@ Minecraft Java Edition, con un'ossessione per le prestazioni.
 
 **Lead Developer** di [Next Roleplay](https://nextroleplay.gg/) · **Fondatore** di Wave Studios & Fluent Studio
 
-[![Discord](https://img.shields.io/badge/Discord-@breachato2-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-@breachato2-5865F2?style=flat-square&logo=discord&logoColor=white)
 [![Telegram](https://img.shields.io/badge/Telegram-@visualizzazionee-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/visualizzazionee)
 [![Telegram](https://img.shields.io/badge/Telegram-@breachatoo-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/breachatoo)
 
